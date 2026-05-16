@@ -115,17 +115,6 @@ The dashboard was developed to help leadership and business stakeholders:
 
 ---
 
-# 📂 Project Files
-
-| File                                    | Description             |
-| --------------------------------------- | ----------------------- |
-| `Sales(1).pbix`                         | Power BI Dashboard File |
-| `Sales-Dashboard- Data(1).xlsx`         | Source Dataset          |
-| `Premium_5_Page_Sales_Presentation.pdf` | Executive Presentation  |
-| `README.md`                             | Project Documentation   |
-
----
-
 # 📊 KPI Summary
 
 | KPI           | Value |
@@ -160,22 +149,7 @@ Through this project, I gained hands-on experience in:
 * Interactive analytics development
 * Data visualization best practices
 
----
 
-# 📬 Connect With Me
-
-If you liked this project or would like to collaborate:
-
-* LinkedIn: Add Your LinkedIn Here
-* GitHub: Add Your GitHub Here
-
----
-
-# ⭐ If You Found This Project Helpful
-
-Please consider giving this repository a ⭐ on GitHub.
-
----
 
 # 📌 Project Status
 
