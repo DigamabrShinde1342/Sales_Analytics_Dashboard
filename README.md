@@ -110,7 +110,8 @@ The dashboard was developed to help leadership and business stakeholders:
 
 # 📷 Dashboard Preview
 
-<img width="100%" src="Screenshot 2026-05-15 001220(1).png">
+<img width="1531" height="911" alt="image" src="https://github.com/user-attachments/assets/2205459d-9420-4464-b677-4be34e57ab31" />
+
 
 ---
 
